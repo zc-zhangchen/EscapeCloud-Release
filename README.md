@@ -6,17 +6,17 @@
 
 ## 📦 最新版本下载
 
-- **夸克网盘下载地址**：👉 [https://pan.quark.cn/s/ed35632a0402](https://pan.quark.cn/s/ed35632a0402)
-- **当前最新版本**：`v2.0.89 (Build 289)`
+- **夸克网盘下载地址**：👉 [https://pan.quark.cn/s/94c7fe90ab92](https://pan.quark.cn/s/94c7fe90ab92)
+- **当前最新版本**：`v2.0.90 (Build 290)`
 - **支持平台**：Android / iOS（最低支持 iOS 15.0）
+- **v2.0.90 更新亮点**：支持全系福特车型名称、加密昵称及官方车型图（45° 实车图与俯视图）动态展示；修复非锐际车型显示异常；优化顶栏设置入口与分组设置体验。
 
-### 网盘目录结构（`v2.0.89`）
+### 网盘目录结构（`v2.0.90`）
 
 ```text
-EscapeCloud/
-└── v2.0.89/
-    ├── EscapeCloud-v2.0.89.apk           # Android 通用安装包（下载后直接安装）
-    └── EscapeCloud-v2.0.89-unsigned.ipa  # iOS 未签名安装包（需自签或巨魔安装，详见下方教程）
+v2.0.90/
+├── EscapeCloud-v2.0.90.apk           # Android 通用安装包（下载后直接安装）
+└── EscapeCloud-v2.0.90-unsigned.ipa  # iOS 未签名安装包（需自签或巨魔安装，详见下方教程）
 ```
 
 > 💡 **安全与零隐私说明**：本仓库仅用于发布安装包网盘下载地址、安装教程、版本功能说明与实机效果展示，不包含任何源代码。
@@ -25,7 +25,7 @@ EscapeCloud/
 
 ## 🍎 iOS 安装教程（爱思助手免费 Apple ID 自签）
 
-网盘中的 `EscapeCloud-v2.0.89-unsigned.ipa` 为**未签名版本**：
+网盘中的 `EscapeCloud-v2.0.90-unsigned.ipa` 为**未签名版本**：
 - 已安装 **TrollStore（巨魔商店，iOS 15.0 ~ 17.0）** 的设备：直接导入 `.ipa` 即可永久免签安装。
 - 普通未越狱 iPhone：使用电脑版 **爱思助手（[www.i4.cn](https://www.i4.cn)）** 搭配个人免费 Apple ID 即可 2 分钟完成自签安装（免费签名有效期 7 天，到期重新签一次覆盖安装即可，**不丢本地数据**）。
 
@@ -39,7 +39,7 @@ EscapeCloud/
 
 ### 第 2 步：导入 IPA 并切换到「使用 Apple ID 签名」
 
-1. 点击左上角 **「添加 IPA 文件」**，选择从网盘下载的 `EscapeCloud-v2.0.89-unsigned.ipa`，并**勾选左侧复选框**。
+1. 点击左上角 **「添加 IPA 文件」**，选择从网盘下载的 `EscapeCloud-v2.0.90-unsigned.ipa`，并**勾选左侧复选框**。
 2. 下方切换到 **「使用 Apple ID 签名」**，点击右侧 **「添加 Apple ID」**：
 
 <p align="center">
